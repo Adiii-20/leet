@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Adiii-20/leet/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Adiii-20/leet/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Adiii-20/leet/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Adiii-20/leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -432,4 +433,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/Adiii-20/leet/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Adiii-20/leet/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adiii-20/leet/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
