@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Adiii-20/leet/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Adiii-20/leet/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Adiii-20/leet/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0835-image-overlap](https://github.com/Adiii-20/leet/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Adiii-20/leet/tree/master/1043-partition-array-for-maximum-sum) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Adiii-20/leet/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/Adiii-20/leet/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/Adiii-20/leet/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Adiii-20/leet/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Adiii-20/leet/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0516-longest-palindromic-subsequence](https://github.com/Adiii-20/leet/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Adiii-20/leet/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0856-score-of-parentheses](https://github.com/Adiii-20/leet/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Adiii-20/leet/tree/master/1021-remove-outermost-parentheses) |
 | [1092-shortest-common-supersequence](https://github.com/Adiii-20/leet/tree/master/1092-shortest-common-supersequence) |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Adiii-20/leet/tree/master/0127-word-ladder) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Adiii-20/leet/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adiii-20/leet/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Adiii-20/leet/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -237,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/Adiii-20/leet/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Adiii-20/leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adiii-20/leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Adiii-20/leet/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Adiii-20/leet/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -335,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Adiii-20/leet/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Adiii-20/leet/tree/master/0210-course-schedule-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Adiii-20/leet/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Adiii-20/leet/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -362,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Adiii-20/leet/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Adiii-20/leet/tree/master/0200-number-of-islands) |
+| [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Adiii-20/leet/tree/master/1254-number-of-closed-islands) |
