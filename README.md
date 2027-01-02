@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Adiii-20/leet/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Adiii-20/leet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/Adiii-20/leet/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Adiii-20/leet/tree/master/1043-partition-array-for-maximum-sum) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Adiii-20/leet/tree/master/0542-01-matrix) |
 | [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Adiii-20/leet/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [1872-stone-game-viii](https://github.com/Adiii-20/leet/tree/master/1872-stone-game-viii) |
 ## Prefix Sum
 |  |
@@ -268,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Adiii-20/leet/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Adiii-20/leet/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Adiii-20/leet/tree/master/0542-01-matrix) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/Adiii-20/leet/tree/master/0835-image-overlap) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Adiii-20/leet/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -285,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Adiii-20/leet/tree/master/0278-first-bad-version) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adiii-20/leet/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/Adiii-20/leet/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Adiii-20/leet/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -320,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Adiii-20/leet/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Adiii-20/leet/tree/master/1631-path-with-minimum-effort) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Adiii-20/leet/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -343,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Adiii-20/leet/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Adiii-20/leet/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
@@ -370,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Adiii-20/leet/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Adiii-20/leet/tree/master/0200-number-of-islands) |
 | [0721-accounts-merge](https://github.com/Adiii-20/leet/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Adiii-20/leet/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Adiii-20/leet/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Adiii-20/leet/tree/master/1254-number-of-closed-islands) |
@@ -455,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Adiii-20/leet/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Adiii-20/leet/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/Adiii-20/leet/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Adiii-20/leet/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Brainteaser
